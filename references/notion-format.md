@@ -48,6 +48,7 @@ Steps:
    - Make it light: `sips -Z 1280 -s format jpeg marked/NN.png --out marked/NN.jpg`; upload the JPG. Never mark or overwrite the original.
    - No pictures of system dialogs, share sheets, file pickers, or anything personal (notifications from other apps).
    - Caption says where to look: "লাল বাক্সে Streak Alerts"।
+   - **Flows a still can't show** (drag & drop, a multi-step plan, an animation): record ≤15 s with `adb shell screenrecord --time-limit 15 /sdcard/f.mp4` while doing it, pull it, and convert to a GIF (`ffmpeg -i f.mp4 -vf "fps=8,scale=360:-1" f.gif`; without ffmpeg, use 2–3 marked stills in order: before → tap → after). Upload the GIF like an image, as one of the max-3 attachments.
 2. **Upload all images first:** for each, `notion-create-file-upload` (`filename` = `<competitor-slug>-<NN_name>.png`) → `scripts/upload_notion.sh <upload_url> "<authorization header value>" <file> <filename>` → it prints the `<image …/>` markdown. The URL expires in minutes: upload right before commenting.
 3. Then `notion-create-comment` with `page_id` = the row, `selection_with_ellipsis` = ~10 chars from the start…end of that line's bold title (if "multiple occurrences", use a unique part of its behaviour line; don't end the snippet on `\]`).
 4. Comments can't be edited: check caption, images and 🔍 line belong to the same feature before sending. If an upload fails, keep the comment back and retry; if it still fails, comment text-only and say so in chat.

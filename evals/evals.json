@@ -1,0 +1,38 @@
+{
+  "skill": "feature-spy",
+  "how_to_run": "Run the skill on the case's apps, then compare its inventory.md with must_find. Recall = found / len(must_find). Target >= 0.9. Record the result in learning/misses.md.",
+  "cases": [
+    {
+      "id": "quran-majeed-vs-greentech-al-quran",
+      "our_app": "Quran Majeed",
+      "competitor": "Al Quran (Tafsir & by Word) - Greentech Apps",
+      "package": "com.greentech.quran",
+      "ground_truth": "Notion 'Other app Idea' row 'Quran Majeed - Green tech' (human-written) + pilot 2026-12-09",
+      "must_find": [
+        "Reading streak (Read Today, Current Streak, weekly bars, next milestone)",
+        "Streak sheet after ~1 min of reading",
+        "Streak Alerts notification setting",
+        "Planner list (Read Complete Quran / Understand Quran plans)",
+        "Create New Planner (custom plan)",
+        "Planner detail: day list, Start Reading, progress %",
+        "Badges grid with locked badges",
+        "Badge unlock rule / Congratulations + Share",
+        "Ruku tab on home and Ruku header in reader",
+        "Voice search",
+        "Popular searches",
+        "Search filter (Exact Word) and 2:255 direct ayah",
+        "Filter bar above keyboard in search",
+        "Explore by Topic with counts",
+        "In-context tutorial tips (Got it)",
+        "Reader bottom bar (Contents, Auto Scroll, Play Audio, Planner)",
+        "Help Us Translate",
+        "Notification Center with Mark all as read",
+        "Salat Times opens partner app / Play Store",
+        "View Tutorials (YouTube)",
+        "Collections drag & drop reorder",
+        "Quick Links on home"
+      ],
+      "pilot_recall": "12 of 22 (2026-12-09, before coverage map)"
+    }
+  ]
+}

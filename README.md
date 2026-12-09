@@ -15,4 +15,6 @@ Ask Claude: "Quran Majeed-এর সঙ্গে <competitor> তুলনা �
 ## Layout
 - `SKILL.md` — workflow and rules
 - `references/` — app registry, exploration guide, report template, Notion format
-- `scripts/` — emulator start/check, capture, tap/visit, screenshot marking, Notion upload
+- `scripts/` — emulator start/check, app manifest, capture, tap/visit (logged), coverage map, screenshot marking, Notion upload
+- `evals/` — ground-truth feature lists per competitor (recall target ≥ 90%)
+- `learning/misses.md` — what each run missed and the rule that fixed it
